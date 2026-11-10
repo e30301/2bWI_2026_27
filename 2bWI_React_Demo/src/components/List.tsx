@@ -1,7 +1,6 @@
 import ListItem from "./ListItem.tsx";
 
-type Props = {
-}
+type Props = {};
 
 export default function List() {
   return (

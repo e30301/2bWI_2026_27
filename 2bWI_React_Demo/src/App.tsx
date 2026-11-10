@@ -1,12 +1,12 @@
-import './App.css'
-import { useState } from 'react'
-import Button from "./components/Button.tsx"
-import Backwards from "./components/Backwards.tsx"
-import Button2 from "./components/Button2.tsx"
-import Gif from "./components/Gif.tsx"
-import Card from "./components/Card.tsx"
-import List from "./components/List.tsx"
-import Egg from "./components/Egg.tsx"
+import "./App.css";
+import { useState } from "react";
+import Button from "./components/Button.tsx";
+import Backwards from "./components/Backwards.tsx";
+import Button2 from "./components/Button2.tsx";
+import Gif from "./components/Gif.tsx";
+import Card from "./components/Card.tsx";
+import List from "./components/List.tsx";
+import Egg from "./components/Egg.tsx";
 
 export default function App() {
   const [show, setShow] = useState(false);
@@ -15,9 +15,10 @@ export default function App() {
   return (
     <>
       {Array.from({ length: eggh }).map((_, i) => (
-            <Egg key={i} />
-          ))}
-      <div id="container" className='container'>
+        <Egg key={i} />
+      ))}
+      <Gif show={show} />
+      <div id="container" className="container">
         <div>
           <div>
             <input
@@ -28,18 +29,16 @@ export default function App() {
               onChange={(e) => eggs(parseInt(e.target.value))}
             />
           </div>
-
         </div>
         <Button text="Counter" />
         <Backwards text="a" />
         <br />
         <Button2 text="button" onClick={() => setShow(true)} />
-        <Gif show={show} />
         <br />
         <Card pname="Donald Trump" occupation="Professionelle Orange" />
         <br />
         <List />
       </div>
     </>
-  )
+  );
 }

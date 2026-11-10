@@ -1,5 +1,5 @@
-import styles from './Gif.module.css';
-import img from '../assets/giphy.gif';
+import styles from "./Gif.module.css";
+import img from "../assets/giphy.gif";
 
 type Props = { show: boolean };
 

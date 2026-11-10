@@ -1,8 +1,8 @@
-import React, { useState } from 'react'
-import img from '../assets/580b57fbd9996e24bc43c108.png';
-import styles from './Egg.module.css';
+import React, { useState } from "react";
+import img from "../assets/580b57fbd9996e24bc43c108.png";
+import styles from "./Egg.module.css";
 
-type Props = {}
+type Props = {};
 
 export default function Egg({}: Props) {
   const top = Math.random() * (window.innerHeight - 60);
@@ -12,19 +12,19 @@ export default function Egg({}: Props) {
   const handleClick = () => {
     const top = Math.random() * (window.innerHeight - 60);
     const left = Math.random() * (window.innerWidth - 60);
-    
+
     setPosition({ top: top, left: left });
   };
 
   return (
-    <img 
-      src={img} 
+    <img
+      src={img}
       onClick={handleClick}
       className={styles.egg}
       style={{
         top: `${position.top}px`,
-        left: `${position.left}px`
+        left: `${position.left}px`,
       }}
     />
-  )
+  );
 }

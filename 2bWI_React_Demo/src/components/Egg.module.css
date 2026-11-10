@@ -9,6 +9,5 @@
   z-index: 1000000000000000;
 }
 .egg:hover {
-    animation: eggr 0.4s linear ;
+  animation: eggr 0.4s linear;
 }
-
