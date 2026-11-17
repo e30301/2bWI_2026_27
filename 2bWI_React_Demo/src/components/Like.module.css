@@ -1,0 +1,5 @@
+* {
+    position: absolute;
+    top: random(0vh, 100vh);
+    left: random(0vw, 100vw);
+}

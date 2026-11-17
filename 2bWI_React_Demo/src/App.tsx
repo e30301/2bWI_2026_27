@@ -7,6 +7,7 @@ import Gif from "./components/Gif.tsx";
 import Card from "./components/Card.tsx";
 import List from "./components/List.tsx";
 import Egg from "./components/Egg.tsx";
+import Like from "./components/Like";
 
 export default function App() {
   const [show, setShow] = useState(false);
@@ -38,6 +39,8 @@ export default function App() {
         <Card pname="Donald Trump" occupation="Professionelle Orange" />
         <br />
         <List />
+        <br />
+        <Like name={"HTL Dornbirn"} subject1={"UFW"} subject2={"SWP"} subject3={"SOPK"} />
       </div>
     </>
   );
