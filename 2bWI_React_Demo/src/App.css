@@ -9,7 +9,7 @@ body {
 }
 .container {
     transform: rotateZ(45deg);
-    animation: 600s rotate forwards infinite linear;
+    animation: 6000s rotate forwards infinite linear;
 }
 
 @keyframes rotate {

@@ -8,6 +8,7 @@ import Card from "./components/Card.tsx";
 import List from "./components/List.tsx";
 import Egg from "./components/Egg.tsx";
 import Like from "./components/Like";
+import Catfact from "./components/Catfact.tsx";
 
 export default function App() {
   const [show, setShow] = useState(false);
@@ -19,7 +20,7 @@ export default function App() {
         <Egg key={i} />
       ))}
       <Gif show={show} />
-      <div id="container" className="container">
+      <div id="container" className="container border-5 p-5 ">
         <div>
           <div>
             <input
@@ -33,6 +34,7 @@ export default function App() {
         </div>
         <Button text="Counter" />
         <Backwards text="a" />
+        <Catfact />
         <br />
         <Button2 text="button" onClick={() => setShow(true)} />
         <br />
