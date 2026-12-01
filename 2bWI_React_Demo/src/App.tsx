@@ -9,6 +9,7 @@ import List from "./components/List.tsx";
 import Egg from "./components/Egg.tsx";
 import Like from "./components/Like";
 import Catfact from "./components/Catfact.tsx";
+import { ProductList } from "./components/ProductCard";
 
 export default function App() {
   const [show, setShow] = useState(false);
@@ -44,6 +45,7 @@ export default function App() {
         <br />
         <Like name={"HTL Dornbirn"} subject1={"UFW"} subject2={"SWP"} subject3={"SOPK"} />
       </div>
+      <ProductList />
     </>
   );
 }
